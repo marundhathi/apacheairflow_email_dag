@@ -42,9 +42,6 @@ Telegram alert fired with customer, salesman,
 product & quantity details
 ```
 
-### Screenshot
-![n8n Workflow](screenshots/n8n.png)
-![Telegram Alert](screenshots/telegram-alert.png)
 
 
 ---
@@ -67,11 +64,6 @@ Change detected? → YES
         ↓
 Email alert sent with change details
 ```
-
-### Screenshot
-![Airflow DAG](screenshots/airflow.png)
-![Email Alert](screenshots/email_dag.png)
-![Email Alert](screenshots/email_dag2.png)
 
 ---
 
